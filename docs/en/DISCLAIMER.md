@@ -67,7 +67,13 @@ Detailed criteria for labs and seminars remain in course-specific materials (`st
 
 ---
 
-## 5. Contact
+## 5. Privacy and Anonymous Usage Metrics
+
+Portal pages collect anonymous, aggregated page-view and section-reading statistics solely to improve educational materials. The site uses no cookies, no `localStorage`/`sessionStorage`, no fingerprinting, and stores no personal data or visitor IP addresses.
+
+---
+
+## 6. Contact
 
 Questions about this declaration — contact the course author or instructor.
 
